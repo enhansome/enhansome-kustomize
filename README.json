@@ -21,7 +21,7 @@
                 "open_issues": 36,
                 "owner": "viaduct-ai",
                 "repo": "kustomize-sops",
-                "stars": 854,
+                "stars": 855,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:01:57.119Z"
@@ -330,7 +330,7 @@
             "open_issues": 111,
             "owner": "ramitsurana",
             "repo": "awesome-kubernetes",
-            "stars": 16150,
+            "stars": 16149,
             "topics": [
               "aws",
               "azure",
@@ -413,7 +413,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:59:58.009Z",
+    "last_updated": "2026-11-29T01:45:49.060Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated and collaborative list of awesome Kustomize resources",
